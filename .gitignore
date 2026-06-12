@@ -4,3 +4,12 @@ dist
 venv
 __pycache__
 *.pyc
+
+# Docker
+.docker
+
+# Vite
+.vite
+
+# Logs
+*.log
